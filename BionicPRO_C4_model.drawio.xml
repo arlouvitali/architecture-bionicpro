@@ -1,0 +1,210 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="bionicpro-updated">
+    <mxGraphModel dx="4604" dy="2696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary-main" parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=top;spacing=10;dashPattern=8 4;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;BionicPRO&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="980" width="1870" x="30" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary-external" parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=top;spacing=10;dashPattern=8 4;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Внешние IdP и каталоги&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[External Systems]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="620" width="320" x="130" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="buyer" parent="1" style="html=1;fontSize=11;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Покупатель протеза&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="200" x="-270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pilot" parent="1" style="html=1;fontSize=11;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Пилот протеза&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Настройка протеза и получение отчётов&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="200" x="-760" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="operator" parent="1" style="html=1;fontSize=11;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Оператор производства&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="200" x="1920" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="ml-engineer" parent="1" style="html=1;fontSize=11;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;ML-инженер&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="200" x="2200" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="store" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Интернет-магазин&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container: Битрикс24]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="keycloak" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Keycloak / IAM Broker&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;SSO, PKCE, федерация внешних IdP и выпуск внутренних JWT&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="280" x="120" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="chip" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Программа в чипе протеза&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Распознавание движений, команды и передача телеметрии&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="260" x="-330" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Приложение для донастройки протеза&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container: iOS, Android, Web]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Настройка протеза и кнопка получения отчёта&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="280" x="-410" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;CRM&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container: Битрикс24]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="830" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-db" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;CRM DB&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container: PostgreSQL/Oracle]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="1450" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="airflow" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Apache Airflow&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;ETL по расписанию из CRM DB и Базы данных&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="260" x="1400" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="clickhouse" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;ClickHouse OLAP&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Витрина отчётности user_report_mart&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="840" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;API&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Операционные API и эндпоинт /reports&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="750" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;База данных&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container: PostgreSQL]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Операционные данные и сырая телеметрия&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="240" x="1200" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="cli-tool" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;cli tool&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Container]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="1620" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="idp-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#64748B;fontColor=#ffffff;strokeColor=#475569;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Региональный IdP A&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[External IdP]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="240" x="170" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="idp-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#64748B;fontColor=#ffffff;strokeColor=#475569;arcSize=10;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Региональный IdP B&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[External IdP]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="240" x="170" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="accounts-dir" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;fillColor=#64748B;fontColor=#ffffff;strokeColor=#475569;" value="&lt;font style=&quot;font-size:16px&quot;&gt;&lt;b&gt;Каталог учётных записей&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[External Directory]&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size:11px&quot;&gt;JIT lookup профиля в стране присутствия&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="240" x="170" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="note-pkce" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;" value="PKCE для клиентского приложения.&lt;br&gt;Во frontend попадают только внутренние токены BionicPRO,&lt;br&gt;а не токены внешних IdP." vertex="1">
+          <mxGeometry height="120" width="250" x="430" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="note-reports" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" value="Airflow обновляет витрину по расписанию.&lt;br&gt;API /reports читает только ClickHouse и отдаёт&lt;br&gt;отчёт только текущему пользователю." vertex="1">
+          <mxGeometry height="120" width="280" x="1100" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="e-buyer-store" edge="1" parent="1" source="buyer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="store" value="Выбор протеза, заказ, оплата">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-store-crm" edge="1" parent="1" source="store" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="crm" value="Создание заказа и лида">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-store-keycloak" edge="1" parent="1" source="store" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="keycloak" value="Единый SSO-доступ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="460" />
+              <mxPoint x="290" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-crm-crmdb" edge="1" parent="1" source="crm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="crm-db" value="Операционные данные CRM">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-operator-crm" edge="1" parent="1" source="operator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="crm" value="Производство и обслуживание">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pilot-chip" edge="1" parent="1" source="pilot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="chip" value="Предоставление миосигналов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pilot-app" edge="1" parent="1" source="pilot" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="app" value="Управление протезом и отчёты">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-350" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-app-chip" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="chip" value="Команды протезу">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-app-keycloak" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="keycloak" value="PKCE / Code Flow">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-chip-api" edge="1" parent="1" source="chip" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="api" value="Отправка технической телеметрии">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-app-api" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="api" value="Запросы на настройку и /reports">
+          <mxGeometry relative="1" x="0.3636" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="530" y="880" />
+              <mxPoint x="530" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-api-keycloak" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="keycloak" value="Проверка JWT / JWKS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="860" />
+              <mxPoint x="660" y="720" />
+              <mxPoint x="370" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-api-db" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="db" value="Операционные данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-api-clickhouse" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="clickhouse" value="GET /reports из готовой витрины">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="690" />
+              <mxPoint x="965" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-airflow-crmdb" edge="1" parent="1" source="airflow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="crm-db" value="Extract CRM">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1570" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-airflow-db" edge="1" parent="1" source="airflow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="db" value="Extract DB / telemetry">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1530" y="610" />
+              <mxPoint x="1320" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-airflow-clickhouse" edge="1" parent="1" source="airflow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="clickhouse" value="Load reporting mart по расписанию">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1530" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-ml-cli" edge="1" parent="1" source="ml-engineer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="cli-tool" value="Управление ML-моделью">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-cli-db" edge="1" parent="1" source="cli-tool" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="db" value="Чтение данных и выгрузка модели">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1380" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-keycloak-idpa" edge="1" parent="1" source="keycloak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="idp-a" value="Identity brokering">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="850" />
+              <mxPoint x="290" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-keycloak-idpb" edge="1" parent="1" source="keycloak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="idp-b" value="Поддержка нескольких внешних IdP">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="1060" />
+              <mxPoint x="510" y="1060" />
+              <mxPoint x="510" y="1480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-keycloak-dir" edge="1" parent="1" source="keycloak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="accounts-dir" value="JIT lookup учётной записи">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="1030" />
+              <mxPoint x="630" y="1030" />
+              <mxPoint x="630" y="1665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
