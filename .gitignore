@@ -1,0 +1,8 @@
+/postgres-keycloak-data
+/crm-db-data
+/telemetry-db-data
+/clickhouse-data
+/airflow/logs
+
+__pycache__/
+*.py[cod]
